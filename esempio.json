@@ -1,0 +1,22 @@
+{
+  "data": "Venerdì 27 novembre 2026",
+  "pun": {"oggi": 277.41, "ieri": 258.16, "giorno": "26/11", "fonte": "dato GME via Segugio",
+          "storico": [["21/11", 241.2], ["24/11", 249.8], ["25/11", 258.16], ["26/11", 277.41]]},
+  "notizie": [
+    {"tipo": "Opportunità", "titolo": "FER X: accesso diretto per impianti fino a 1 MW",
+     "per_noi": "Clienti imprese e agrivoltaico: proporre lo studio di fattibilità.",
+     "scadenza": "asta: qualifica 30/11"},
+    {"tipo": "Obbligo", "titolo": "Impianti MT oltre 100 kW: CCI con PF2 (ARERA 23/2026)",
+     "per_noi": "Senza adeguamento GSE e Terna sospendono i pagamenti. Controllare i nostri impianti MT.",
+     "scadenza": "31/12/2026"},
+    {"tipo": "Da sapere", "titolo": "Bonus casa 2027: il DDL conferma 50% e 36%",
+     "per_noi": "Testo non definitivo: chi paga entro il 31/12 ha l'aliquota certa.",
+     "scadenza": "legge entro 31/12"},
+    {"tipo": "Da sapere", "titolo": "Manovra: 1,2 miliardi per incentivi fotovoltaico",
+     "per_noi": "Bonus per imprese e privati: attendere il testo prima di proporlo ai clienti.",
+     "scadenza": ""},
+    {"tipo": "Da sapere", "titolo": "Gas PSV in calo: 0,98 €/Smc (–3,5%)",
+     "per_noi": "Luce su, gas giù: rafforza la convenienza delle pompe di calore con FV.",
+     "scadenza": ""}
+  ]
+}
