@@ -1,0 +1,8 @@
+{"data": "Mercoledì 9 dicembre 2026",
+ "notizie": [
+  {"tipo": "Da provare", "titolo": "Claude in Slack per i piani Team", "per_noi": "Se in futuro useremo Slack, i colleghi potranno chiedere a Claude direttamente nei canali."},
+  {"tipo": "Da sapere", "titolo": "Nuovi controlli admin: app mobile e file caricati", "per_noi": "Dall'Admin del Team si può bloccare l'app mobile e controllare quali file vengono caricati."},
+  {"tipo": "Da insegnare", "titolo": "Plugin e Progetti in beta", "per_noi": "Da mostrare nel prossimo incontro: come collegare un Progetto alle offerte."},
+  {"tipo": "Attenzione", "titolo": "Ritirati Sonnet 4.5 e 4.6", "per_noi": "Controllare che le automazioni non usino ancora i modelli vecchi."}
+ ],
+ "da_provare": "Apri le impostazioni del workspace Team, controlla chi può caricare file e attiva i limiti sull'app mobile."}
