@@ -1,0 +1,9 @@
+{"data": "Venerdì 18 dicembre 2026",
+ "notizie": [
+  {"tipo": "Da provare", "titolo": "Docs, Slides e Design fuori beta in Claude", "per_noi": "Documenti, presentazioni e grafiche si creano in conversazione su tutti i piani. Claude Design standalone è chiuso dal 14/12.", "da_provare": "Chiedi a Claude una presentazione di un'offerta FV partendo da un testo già pronto."},
+  {"tipo": "Da sapere", "titolo": "Accedi con Claude per i plugin (beta)", "per_noi": "Gli sviluppatori di plugin possono offrire l'accesso con l'account Claude; con l'auto-connect l'admin Team collega i plugin a tutti."},
+  {"tipo": "Attenzione", "titolo": "AI Act: Digital Omnibus approvato", "per_noi": "Alto rischio rinviato (Allegato III al 2/12/2027), ma restano trasparenza e marcatura dei contenuti sintetici: da verificare sul testo."},
+  {"tipo": "Da sapere", "titolo": "Manovra 2027: 60 milioni per IA e cyber nelle PMI", "per_noi": "Emendamento del Governo, contributi a fondo perduto più credito cloud al 30%. Non ancora definitivo: da seguire."},
+  {"tipo": "Da sapere", "titolo": "ChatGPT Skydive su Mac", "per_noi": "Voce, vista dello schermo e azioni sul computer; in Italia solo app macOS, piano Business Premium."}
+ ],
+ "da_provare": "Crea in Claude una presentazione di un'offerta FV a partire da un testo già pronto e rifinisci con un prompt."}
