@@ -1,0 +1,9 @@
+{"data": "Lunedì 21 dicembre 2026",
+ "notizie": [
+  {"tipo": "Da provare", "titolo": "Connettori: Claude invia e salva file nelle app", "per_noi": "Ora Claude può mandare file alle app collegate e salvarne di nuovi (disponibile per tutti dal 18/12).", "da_provare": "Chiedi a Claude di salvare una bozza di relazione direttamente in una cartella Drive."},
+  {"tipo": "Attenzione", "titolo": "Browser cloud di Claude: login salvati e codici 2FA", "per_noi": "Claude può usare login salvati e compilare i codici a due fattori, con la tua approvazione.", "da_provare": "Decidere con Andrea se e per quali siti abilitarlo sul Team."},
+  {"tipo": "Attenzione", "titolo": "Claude Code: cambia l'auto mode il 16/02/2027", "per_noi": "Avviso di deprecazione: controllare impostazioni e gateway prima di febbraio.", "da_provare": "Verificare le routine che usano l'auto mode."},
+  {"tipo": "Da sapere", "titolo": "AI Act: il rinvio non ferma tutto", "per_noi": "Alfabetizzazione del personale e trasparenza restano obblighi; l'alto rischio slitta al 2/12/2027.", "da_provare": "Annotare la formazione fatta ai colleghi come prova."},
+  {"tipo": "Da sapere", "titolo": "Manovra 2027: fondi per IA nelle PMI", "per_noi": "Previsti 115 milioni per digitalizzazione PMI, 60 a fondo perduto per IA e cyber. Da confermare entro il 31/12.", "da_provare": "Seguire l'approvazione e il bando attuativo."}
+ ],
+ "da_provare": "Chiedi a Claude di salvare una bozza di relazione direttamente in una cartella Drive con il connettore."}
