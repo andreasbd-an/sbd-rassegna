@@ -1,0 +1,8 @@
+{"data": "Martedì 22 dicembre 2026",
+ "notizie": [
+  {"tipo": "Attenzione", "titolo": "Arrivano Opus 5.6 e Sonnet 5.6", "per_noi": "Disponibili dal 21/12. Opus 5.6 richiede conservazione dati di default; Sonnet 5.6 ha il ragionamento sempre attivo: controllare le automazioni."},
+  {"tipo": "Da provare", "titolo": "Promo vacanze: uso Claude dimezzato", "per_noi": "Dal 21/12 al 3/1 sul Team l'uso conta la metà verso i limiti: buon momento per provare lavori lunghi."},
+  {"tipo": "Attenzione", "titolo": "Falle sui connettori: ChatGPT e Git MCP", "per_noi": "ZombieAgent (ChatGPT, corretta il 16/12) e tre falle nel server Git MCP di Anthropic (corrette il 18/12): aggiornare e limitare i permessi."},
+  {"tipo": "Da sapere", "titolo": "Copilot Business: offerta fino al 31/12", "per_noi": "Indicato a 18,20 €/utente/mese, 15,60 € il primo anno se acquistato entro il 31/12. Da verificare."}
+ ],
+ "da_provare": "Con la promo, fai fare a Claude un lavoro lungo (es. confronto di due capitolati) e verifica come cambia il consumo."}
