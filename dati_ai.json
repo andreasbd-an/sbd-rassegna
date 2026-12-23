@@ -1,0 +1,9 @@
+{"data": "Mercoledì 23 dicembre 2026",
+ "notizie": [
+  {"tipo": "Da provare", "titolo": "Claude Duet: scegli modello e livello di sforzo", "per_noi": "Su Pro, Max, Ultra e sui Team dove l'organizzazione lo consente: Opus 5.6 per le relazioni, Sonnet 5.6 per le mail."},
+  {"tipo": "Da sapere", "titolo": "Progetti che si scrivono tra loro (beta)", "per_noi": "Per ora solo Pro, Max e Ultra, non Team: utile in futuro per collegare Progetti offerte e pratiche."},
+  {"tipo": "Attenzione", "titolo": "Claude Code: advisor sperimentale off dal 5/1", "per_noi": "Dal 5 gennaio 2027 si spegne con API e app Anthropic: controllare le routine che lo usano."},
+  {"tipo": "Da sapere", "titolo": "Gemini agent nei piani Workspace Business", "per_noi": "Rollout dall'11/12; per i clienti esistenti si attiva dall'admin dal 16/12. Utile se si usa Google Workspace."},
+  {"tipo": "Da sapere", "titolo": "ChatGPT: video live e condivisione schermo", "per_noi": "Dal 18/12 su Plus, Pro, Business ed Enterprise in app mobile: utile per sopralluoghi, ma attenzione ai dati dei clienti."}
+ ],
+ "da_provare": "In Claude Duet scegli Opus 5.6 con sforzo alto per una relazione tecnica e Sonnet 5.6 per una mail, poi confronta qualità e consumo."}
