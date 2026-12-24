@@ -1,0 +1,19 @@
+{
+  "data": "Giovedì 24 dicembre 2026",
+  "pun": {"oggi": 187.88, "ieri": 197.44, "giorno": "22/12", "fonte": "dato GME via Segugio",
+          "storico": [["16/12", 238.83], ["17/12", 219.51], ["18/12", 201.63], ["19/12", 186.38], ["20/12", 185.81], ["21/12", 197.44], ["22/12", 187.88]]},
+  "notizie": [
+    {"tipo": "Da sapere", "titolo": "Manovra 2027: fiducia alla Camera, bonus casa 50% e 36% confermati",
+     "per_noi": "Pompe di calore reinserite tra le spese detraibili; bocciato il ritorno al 65%. Il testo passa al Senato.",
+     "scadenza": "entrata in vigore 01/01/2027"},
+    {"tipo": "Opportunità", "titolo": "Bonus colonnine domestiche: sportello aperto fino al 31/01/2027",
+     "per_noi": "Riguarda i clienti privati con wallbox installata tra il 26/06 e il 31/12/2026; fondi 68 milioni fino al 2030.",
+     "scadenza": "31/01/2027 ore 12"},
+    {"tipo": "Da sapere", "titolo": "CER: il CNEL propone incentivi fino al 2030",
+     "per_noi": "Il ddl porta la scadenza della tariffa sull'energia condivisa dal 2027 al 2030; non è nel DL 207/2026.",
+     "scadenza": ""},
+    {"tipo": "Da sapere", "titolo": "Gas PSV in calo: 0,72557 €/Smc (–6,6%)",
+     "per_noi": "Luce e gas scendono insieme; incide sul confronto tra pompe di calore e caldaie.",
+     "scadenza": ""}
+  ]
+}
