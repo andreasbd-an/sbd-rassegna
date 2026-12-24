@@ -1,0 +1,9 @@
+{"data": "Giovedì 24 dicembre 2026",
+ "notizie": [
+  {"tipo": "Attenzione", "titolo": "Browser di Claude: accessi salvati e codici 2FA", "per_noi": "Claude può usare login salvati e inserire codici di verifica (con tuo ok): decidere prima quali siti consentire."},
+  {"tipo": "Da sapere", "titolo": "Promo festività: limiti d'uso doppi fino al 3/1", "per_noi": "Su Pro, Max, Ultra e Team l'uso conta la metà fino al 3 gennaio: buon momento per provare Claude Code."},
+  {"tipo": "Attenzione", "titolo": "Claude Code: advisor off dal 5/1, auto mode dal 16/2", "per_noi": "Controllare script e routine che usano l'advisor o l'auto mode e aggiornare prima delle scadenze."},
+  {"tipo": "Da insegnare", "titolo": "AI Act: trasparenza e formazione del personale", "per_noi": "Resta l'obbligo di alfabetizzazione (art. 4); verificare le date sui contenuti generati dall'IA."},
+  {"tipo": "Da sapere", "titolo": "Manovra 2027: 60 milioni per IA e cybersecurity PMI", "per_noi": "Bando MIMIT non ancora aperto: da seguire a gennaio per eventuale contributo."}
+ ],
+ "da_provare": "Fai un breve elenco dei siti su cui Claude potrebbe usare un login salvato e scegli quali consentire solo con tuo ok."}
