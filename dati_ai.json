@@ -1,0 +1,9 @@
+{"data": "Venerdì 25 dicembre 2026",
+ "notizie": [
+  {"tipo": "Da sapere", "titolo": "Natale: uso di Claude doppio fino al 3 gennaio", "per_noi": "Dal 21/12 al 3/1 i piani Team hanno limiti d'uso raddoppiati, in automatico, su web, desktop, mobile e Claude Code."},
+  {"tipo": "Da sapere", "titolo": "Progetti che si scrivono tra loro (beta)", "per_noi": "Per ora solo Pro, Max e Ultra: non è nel nostro piano Team, nessuna azione. Lo teniamo d'occhio."},
+  {"tipo": "Attenzione", "titolo": "Sonnet 4.6 tolto dal selettore modelli", "per_noi": "Il sostituto indicato è Sonnet 5.5: controllare che routine e automazioni non puntino al modello vecchio."},
+  {"tipo": "Da sapere", "titolo": "Voucher Cloud e Cybersicurezza: fino al 20/1", "per_noi": "Invitalia, 150 milioni, sportello aperto fino al 20/1/2027. In manovra altri 60 milioni per l'IA nelle PMI, non ancora attivi."},
+  {"tipo": "Da sapere", "titolo": "AI Act: marcatura dei contenuti dal 2/12", "per_noi": "Obbligo di marcatura leggibile dei contenuti generati dall'IA, in capo soprattutto ai fornitori. Verificare per immagini e video marketing."}
+ ],
+ "da_provare": "In questi giorni di limiti doppi, prova a far scrivere a Claude una relazione tecnica lunga partendo da un Progetto con i tuoi modelli."}
