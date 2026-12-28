@@ -1,0 +1,22 @@
+{
+  "data": "Lunedì 28 dicembre 2026",
+  "pun": {"oggi": 178.56, "ieri": 191.71, "giorno": "24/12 (ultimo disponibile)", "fonte": "dato GME via Comparasemplice",
+          "storico": [["18/12", 201.63], ["19/12", 186.38], ["20/12", 185.81], ["21/12", 197.44], ["22/12", 187.88], ["23/12", 191.71], ["24/12", 178.56]]},
+  "notizie": [
+    {"tipo": "Obbligo", "titolo": "Bonus colonnine domestiche: sportello aperto fino al 31/01/2027",
+     "per_noi": "Contributo fino all'80% per wallbox installate tra 26/06 e 31/12/2026; riguarda i clienti con ricarica domestica.",
+     "scadenza": "31/12/2026 fine lavori; domande 31/01/2027"},
+    {"tipo": "Opportunità", "titolo": "FER X: domande chiuse il 17/12, 2ª asta a marzo 2027",
+     "per_noi": "Graduatoria della 1ª asta attesa a metà gennaio; qualifica per la 2ª entro il 07/01/2027. Riguarda gli impianti FV delle imprese.",
+     "scadenza": "07/01/2027"},
+    {"tipo": "Da sapere", "titolo": "MASE: firmato il decreto sul calore rinnovabile, 60 mln/anno",
+     "per_noi": "Aste GSE per grandi impianti (pompe di calore, solare termico, geotermia); decreto non ancora in vigore.",
+     "scadenza": ""},
+    {"tipo": "Da sapere", "titolo": "Manovra: voto finale al Senato entro il 31/12",
+     "per_noi": "Bonus casa confermato 50% prima casa e 36% altri; respinto l'emendamento sul 65% per ecobonus.",
+     "scadenza": "legge entro 31/12/2026"},
+    {"tipo": "Da sapere", "titolo": "CER: il CNEL propone la tariffa fino al 2030",
+     "per_noi": "Oggi termine al 31/12/2027, tetto 5 GW; sportello per il contributo a fondo perduto chiuso.",
+     "scadenza": ""}
+  ]
+}
