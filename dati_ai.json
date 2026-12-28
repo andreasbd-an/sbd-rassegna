@@ -1,0 +1,9 @@
+{"data": "Lunedì 28 dicembre 2026",
+ "notizie": [
+  {"tipo": "Da provare", "titolo": "Nuovi Progetti Claude attivi sul Team dal 17/12", "per_noi": "Un Progetto può lanciare più attività in parallelo e riferire. Controllare in Impostazioni organizzazione > Progetti."},
+  {"tipo": "Da sapere", "titolo": "Claude 3D Builds (beta)", "per_noi": "Da testi, foto o file STEP crea modelli 3D editabili. Solo Pro, Max, Ultra: non è un CAD, non per il Team."},
+  {"tipo": "Da sapere", "titolo": "Manovra 2027: 60 milioni per IA e cyber nelle PMI", "per_noi": "Voto finale al Senato entro fine anno; il bando non c'è. Il voucher Invitalia chiude il 20/1/2027."},
+  {"tipo": "Attenzione", "titolo": "ChatGPT Skydive: agente che usa il PC", "per_noi": "Guarda lo schermo e muove il mouse (Mac, poi Windows). Non usarlo con dati dei clienti aperti."},
+  {"tipo": "Da sapere", "titolo": "Google Workspace: agente Gemini e Minis", "per_noi": "Console admin per agenti e spesa; ora anche modelli Claude attivabili. Rilevante solo se usiamo Workspace."}
+ ],
+ "da_provare": "Nelle impostazioni del Team verifica se i nuovi Progetti sono attivi, poi crea un Progetto di prova con le istruzioni offerte SBD."}
