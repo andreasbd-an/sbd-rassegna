@@ -1,0 +1,9 @@
+{"data": "Martedì 29 dicembre 2026",
+ "notizie": [
+  {"tipo": "Da sapere", "titolo": "Progetti Claude che si scrivono tra loro (beta)", "per_noi": "Dal 22/12, su Pro, Max e Ultra; non è indicato per Team. Claude chiede il permesso e si disattiva per Progetto."},
+  {"tipo": "Da sapere", "titolo": "Voucher PMI per IA e cybersicurezza in manovra", "per_noi": "60 milioni a fondo perduto, grandi imprese escluse. Serve il voto del Senato e poi il decreto MIMIT."},
+  {"tipo": "Attenzione", "titolo": "ZombieAgent: fuga di dati dai connettori ChatGPT", "per_noi": "Prompt injection su Gmail e Drive collegati, corretta da OpenAI il 16/12. Vale anche per i nostri connettori."},
+  {"tipo": "Da insegnare", "titolo": "AI Act: dal 2/12 scattano trasparenza e marcatura", "per_noi": "Resta l'obbligo di alfabetizzazione del personale (art. 4). Da ricordare nel prossimo incontro."},
+  {"tipo": "Da provare", "titolo": "Gemini in Gmail e Slides per le aziende", "per_noi": "AI Inbox nei piani Workspace Business e Slides modificabili con un solo prompt."}
+ ],
+ "da_provare": "Apri un Progetto Claude con le offerte tipo e prova a fargli rivedere una bozza; poi controlla quali connettori Gmail e Drive sono attivi."}
