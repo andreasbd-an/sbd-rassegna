@@ -1,0 +1,8 @@
+{"data": "Mercoledì 30 dicembre 2026",
+ "notizie": [
+  {"tipo": "Attenzione", "titolo": "Opus 5.6 e Sonnet 5.6: cambi per le automazioni", "per_noi": "Su Sonnet 5.6 il ragionamento è sempre attivo e gli output strutturati non garantiscono più lo schema: da controllare nelle routine."},
+  {"tipo": "Attenzione", "titolo": "Scadenze Claude di inizio gennaio", "per_noi": "Promo limiti doppi finisce il 3/1; il 5/1 si spegne l'advisor di Claude Code e il model router include i nuovi modelli."},
+  {"tipo": "Da sapere", "titolo": "Opus 5.6 e conservazione dei dati", "per_noi": "Anthropic ha pubblicato una nota sulla data retention di Opus 5.6 per i clienti business: da leggere per i dati dei clienti."},
+  {"tipo": "Attenzione", "titolo": "ChatGPT Business: note delle riunioni su Mac", "per_noi": "Dal 22/12 registra le riunioni con consenso: serve avvisare i partecipanti e non usarlo su riunioni con dati clienti."}
+ ],
+ "da_provare": "Prima del 5/1 apri le routine Claude Code/API che usano Sonnet e verifica che girino su Sonnet 5.6 senza errori."}
