@@ -1,0 +1,9 @@
+{"data": "Giovedì 31 dicembre 2026",
+ "notizie": [
+  {"tipo": "Da provare", "titolo": "Claude Sheets e Meetings per il Team", "per_noi": "Sheets è fuori beta (una sola fonte); Meetings porta Claude in una call Google Meet come partecipante visibile."},
+  {"tipo": "Da sapere", "titolo": "Agente Gemini nei piani Workspace Business", "per_noi": "Google lo include senza costi extra nei piani Business; l'admin può bloccarlo dalla console."},
+  {"tipo": "Da sapere", "titolo": "Manovra 2027: 60 milioni di voucher IA per PMI", "per_noi": "Camera approvata il 22/12, Senato entro fine anno; regole attese con decreto MIMIT. Voucher Cloud aperto fino al 20/1."},
+  {"tipo": "Da insegnare", "titolo": "AI Act dopo il Digital Omnibus", "per_noi": "Alfabetizzazione del personale già obbligatoria; alto rischio slitta al 2027-2028. Verificare la data per la marcatura dei contenuti."},
+  {"tipo": "Attenzione", "titolo": "Server MCP malevoli e sampling", "per_noi": "Istruzioni nascoste possono far uscire dati: collegare solo connettori ufficiali e verificati."}
+ ],
+ "da_provare": "In un Progetto Claude carica un'offerta e chiedi di ricavarne un foglio con Claude Sheets; controlla poi le formule a mano."}
