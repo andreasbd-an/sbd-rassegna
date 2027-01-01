@@ -1,0 +1,22 @@
+{
+  "data": "Venerdì 1 gennaio 2027",
+  "pun": {"oggi": 187.64, "ieri": 180.35, "giorno": "29/12", "fonte": "dato GME via Comparasemplice",
+          "storico": [["22/12", 187.88], ["23/12", 191.71], ["24/12", 178.56], ["25/12", 175.63], ["26/12", 148.30], ["27/12", 176.19], ["28/12", 180.35], ["29/12", 187.64]]},
+  "notizie": [
+    {"tipo": "Obbligo", "titolo": "Wallbox fino a 22 kW: dal 2027 requisiti CIR",
+     "per_noi": "Riguarda le colonnine private nuove o sostituite che installiamo; sportello bonus 2026 aperto fino al 31/01 ore 12.",
+     "scadenza": "domande bonus: 31/01/2027"},
+    {"tipo": "Opportunità", "titolo": "FER X: qualifica preliminare entro il 7 gennaio",
+     "per_noi": "Riguarda i clienti imprese che puntano alla seconda procedura competitiva, prevista a marzo 2027.",
+     "scadenza": "07/01/2027"},
+    {"tipo": "Da sapere", "titolo": "Bonus casa 2027: confermati 50% e 36% in Legge di Bilancio",
+     "per_noi": "Aliquote certe per i lavori 2027; l'ecobonus al 65% sulla prima casa è stato respinto.",
+     "scadenza": ""},
+    {"tipo": "Da sapere", "titolo": "ARERA connessioni: decadenze dall'11 gennaio",
+     "per_noi": "Tocca le richieste di connessione in rete; prima open season attesa entro il 1° marzo.",
+     "scadenza": "11/01/2027"},
+    {"tipo": "Da sapere", "titolo": "ADM: nuovi tracciati accise dal 1° gennaio",
+     "per_noi": "Riguarda i clienti con officina elettrica; istruzioni di compilazione in arrivo.",
+     "scadenza": "dichiarazione: 31/03/2027"}
+  ]
+}
