@@ -1,0 +1,9 @@
+{"data": "Venerdì 1 gennaio 2027",
+ "notizie": [
+  {"tipo": "Attenzione", "titolo": "Memoria e ricerca chat: attive dal 19/01", "per_noi": "Dal 19/01 si attivano da sole per chi non ha scelto. Per tenerle spente serve l'impostazione in Organization settings > Capabilities."},
+  {"tipo": "Attenzione", "titolo": "Opus 4.5 ritirato sull'API il 22/01", "per_noi": "Controllare che script e automazioni non usino ancora Opus 4.5. Il 5/01 si spegne anche l'advisor sperimentale di Claude Code."},
+  {"tipo": "Da sapere", "titolo": "ChatGPT Classic chiude il 30/01", "per_noi": "Chi usa ChatGPT per il CAD passerà alla nuova versione, con limiti condivisi con Codex. Avvisare i colleghi."},
+  {"tipo": "Da sapere", "titolo": "Agente Gemini nei piani Workspace Business", "per_noi": "Per i clienti esistenti è spento: lo attiva l'amministratore. Limiti promozionali fino al 31/01."},
+  {"tipo": "Da sapere", "titolo": "Manovra 2027: 60 milioni per IA nelle PMI", "per_noi": "Emendamento con fondi per IA e cybersicurezza e credito d'imposta cloud fino al 30%. È ancora una proposta."}
+ ],
+ "da_provare": "Apri Organization settings > Capabilities nel Team e decidi se tenere accesa la memoria delle chat prima del 19/01."}
